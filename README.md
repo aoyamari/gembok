@@ -1,11 +1,19 @@
-# Gembok: /p/ objects only their owner realm can change
+# Gembok
 
-*Gembok* is Indonesian for padlock. It is a small Gno library of objects (`Lock`, `Counter`,
-`peta.Map`) that only the realm that created them can mutate, **even when a pointer to them leaks**.
-It comes with a live attack matrix (two victim realms and a thief realm) deployed on the Onyx testnet,
-so you can see which objects fail closed and which do not.
+*Gembok* is Indonesian for padlock. A small Gno library of `/p/` objects (`Lock`, `Counter`, `peta.Map`) that only the realm that created them can change, written in pure Gno for [Gno.land](https://gno.land).
 
-**Live demo:** https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok (front page on the Onyx testnet, with links to all six packages)
+On Gno, a leaked pointer to a `/p/` object lets another realm write it. That is borrow rule #2, and it is documented. Gembok mutators take the caller's live `cur`, like `Inc(0, cur)`, and accept only the owner realm, so a leaked handle fails closed. Open the live attack matrix on [gnoweb](https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok): no wallet and no JavaScript required to read it.
+
+- Demo video: https://youtu.be/HGwMd-KyH5o
+- Front page (`r/gembok`, LIVE): https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok
+- Library (`p/gembok`, LIVE): https://onyx.testnets.gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok
+- Owner-bound map (`p/gembok/peta`, LIVE): https://onyx.testnets.gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok/peta
+- Comparison counters (`p/pembanding`, LIVE): https://onyx.testnets.gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/pembanding
+- Victim 1, the vault (`r/brankas`, LIVE): https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/brankas
+- Victim 2, the careless vault (`r/ceroboh`, LIVE): https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/ceroboh
+- The thief (`r/maling`, LIVE): https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/maling
+
+Live on Onyx (`onyx-1`): all seven packages passed GPAS and return HTTP 200. `p/gembok` is at block 1537552, the other five packages at 1537730–1537780, and the front page `r/gembok` at 1539072. After the matrix, `brankas` shows polos 4, implisit 3, and buku 3 with keys from `maling`, while kunci and peta stay at 2. `ceroboh` is taken over (S21: Gembok guards the object, not the variable). Full deploy record, gas, and the attack matrix are below.
 
 > **What this is not.** It is not a VM bug report. The behaviour it guards against is documented
 > (borrow rule #2 in `docs/resources/gno-interrealm.md`, and `gno-security-guide.md` §5.1a), and the
