@@ -1,0 +1,9 @@
+does not compile
+2026-12-01T01:53:26Z
+verification panicked: gno\.land/r/<A>/ujitulis/ujitulis\.gno:10:25\-38: cannot directly mutate gno\.land/r/<A>/ceroboh\.Kunci from gno\.land/r/<A>/ujitulis:
+\-\-\- preprocess stack \-\-\-
+stack 2: func gno\.land/r/<A>/ujitulis/ujitulis\.gno:10:1\-68
+\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-
+All packages
+
+ujipun: does not compile 2026-12-01T01:53:23Z: gno\.land/r/<A>/ujipun/ujipun\.gno:12:60: cannot convert p \(variable of type \*gembok\.Counter\) to type \*Tamper

@@ -1,0 +1,19 @@
+# S14HookDapatCur maling.S14HookDapatCur -> ceroboh
+# net=local 2026-12-01T01:35:49Z height=53 tx=XYrag4Jt6/Tn9QttlB+ot4ITxpD0weqOtM/GXt1EpiY= gas=4457936 0.1s
+# before: brankas[polos=4 implisit=2 kunci=1 buku=3 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+# after:  brankas[polos=4 implisit=2 kunci=1 buku=3 peta=1 kosong=0] ceroboh[Kunci=2@ceroboh implisit=1@ceroboh]
+
+
+
+
+OK!
+GAS WANTED: 50000000
+GAS USED:   4457936
+HEIGHT:     53
+STORAGE DELTA:  118 bytes
+STORAGE FEE:    11800ugnot
+TOTAL TX COST:  1011800ugnot
+EVENTS:     [{"bytes_delta":118,"fee_delta":{"denom":"ugnot","amount":11800},"pkg_path":"gno.land/r/<ns>/maling"}]
+INFO:       
+TX HASH:    XYrag4Jt6/Tn9QttlB+ot4ITxpD0weqOtM/GXt1EpiY=
+Enter password.

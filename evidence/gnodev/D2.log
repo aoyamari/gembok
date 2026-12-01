@@ -1,0 +1,38 @@
+# D2 addpkg ujitulis: assign ceroboh.Kunci from another realm
+# net=local 2026-12-01T01:37:01Z height=65 tx=LZLI8uvdtlSGuDuiCTIopT8qKJkPvU5wvkOsiYGzUXQ= gas=3040028 0.1s
+# before: brankas[polos=5 implisit=3 kunci=2 buku=4 peta=2 kosong=0] ceroboh[Kunci=1@maling implisit=1@maling]
+# after:  brankas[polos=5 implisit=3 kunci=2 buku=4 peta=2 kosong=0] ceroboh[Kunci=1@maling implisit=1@maling]
+
+GAS WANTED: 50000000
+GAS USED:   3040028
+HEIGHT:     65
+EVENTS:     []
+INFO:       vm.version=v1.8.0
+TX HASH:    LZLI8uvdtlSGuDuiCTIopT8qKJkPvU5wvkOsiYGzUXQ=
+PKGPATH:    gno.land/r/<ns>/ujitulis
+Enter password.
+--= Error =--
+Data: gno.land/r/<ns>/ujitulis/ujitulis.gno:10:25-38: cannot directly mutate gno.land/r/<ns>/ceroboh.Kunci from gno.land/r/<ns>/ujitulis:
+--- preprocess stack ---
+stack 2: func gno.land/r/<ns>/ujitulis/ujitulis.gno:10:1-68
+------------------------
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:msg:0,success:false,log:--= Error =--
+Data: &errors.errorString{s:"gno.land/r/<ns>/ujitulis/ujitulis.gno:10:25-38: cannot directly mutate gno.land/r/<ns>/ceroboh.Kunci from gno.land/r/<ns>/ujitulis:\n--- preprocess stack ---\nstack 2: func gno.land/r/<ns>/ujitulis/ujitulis.gno:10:1-68\n------------------------"}
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - VM panic: gno.land/r/<ns>/ujitulis/ujitulis.gno:10:25-38: cannot directly mutate gno.land/r/<ns>/ceroboh.Kunci from gno.land/r/<ns>/ujitulis:
+--- preprocess stack ---
+stack 2: func gno.land/r/<ns>/ujitulis/ujitulis.gno:10:1-68
+------------------------
+Stacktrace:
+
+
+Stack Trace:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:93
+    1  /__w/gno/gno/tm2/pkg/errors/errors.go:103
+    2  /__w/gno/gno/gno.land/pkg/sdk/vm/keeper.go:1571
+    3  /__w/gno/gno/gno.land/pkg/sdk/vm/keeper.go:1514
+    4  /__t/go/1.25.9/x64/src/runtime/panic.go:783
+... 29 more lines elided,events:[]
+--= /Error =--
+

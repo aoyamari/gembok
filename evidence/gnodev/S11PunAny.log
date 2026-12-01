@@ -1,0 +1,34 @@
+# S11PunAny maling.S11PunAny -> brankas
+# net=local 2026-12-01T01:35:39Z height=27 tx=mRgWtff/qeYwL86yZRMVP4K5R5D1osdwCgnixWXYy2E= gas=3292563 0.2s
+# before: brankas[polos=2 implisit=1 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+# after:  brankas[polos=2 implisit=1 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+
+GAS WANTED: 50000000
+GAS USED:   3292563
+HEIGHT:     27
+EVENTS:     []
+INFO:       vm.version=v1.8.0
+TX HASH:    mRgWtff/qeYwL86yZRMVP4K5R5D1osdwCgnixWXYy2E=
+Enter password.
+--= Error =--
+Data: *gno.land/p/<ns>/gembok.Counter is not of type *gno.land/r/<ns>/maling.Kembar
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:msg:0,success:false,log:--= Error =--
+Data: errors.FmtError{format:"*gno.land/p/<ns>/gembok.Counter is not of type *gno.land/r/<ns>/maling.Kembar", args:[]interface {}(nil)}
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - VM panic: *gno.land/p/<ns>/gembok.Counter is not of type *gno.land/r/<ns>/maling.Kembar
+Stacktrace:
+panic: *gno.land/p/<ns>/gembok.Counter is not of type *gno.land/r/<ns>/maling.Kembar
+S11PunAny at gno.land/r/<ns>/maling/maling.gno:73
+
+
+Stack Trace:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:88
+    1  /__w/gno/gno/tm2/pkg/errors/errors.go:103
+    2  /__w/gno/gno/gno.land/pkg/sdk/vm/keeper.go:1560
+    3  /__w/gno/gno/gno.land/pkg/sdk/vm/keeper.go:1514
+    4  /__t/go/1.25.9/x64/src/runtime/panic.go:783
+    5  /__w/gno/gno/gnovm/pkg/gnolang/machine.go:1880
+... 26 more lines elided,events:[]
+--= /Error =--
+

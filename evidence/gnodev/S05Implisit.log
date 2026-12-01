@@ -1,0 +1,34 @@
+# S05Implisit maling.S05Implisit -> brankas
+# net=local 2026-12-01T01:35:35Z height=19 tx=gVaOndOpEvj4j201IAIhpnTQX6ZuKlej1tPMws3YArc= gas=3579241 0.1s
+# before: brankas[polos=2 implisit=1 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+# after:  brankas[polos=2 implisit=1 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+
+GAS WANTED: 50000000
+GAS USED:   3579241
+HEIGHT:     19
+EVENTS:     []
+INFO:       vm.version=v1.8.0
+TX HASH:    gVaOndOpEvj4j201IAIhpnTQX6ZuKlej1tPMws3YArc=
+Enter password.
+--= Error =--
+Data: pembanding.Implisit: Inc refused, realm-context gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:msg:0,success:false,log:--= Error =--
+Data: errors.FmtError{format:"pembanding.Implisit: Inc refused, realm-context gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas", args:[]interface {}(nil)}
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - VM panic: pembanding.Implisit: Inc refused, realm-context gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas
+Stacktrace:
+panic: pembanding.Implisit: Inc refused, realm-context gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas
+(*gno.land/p/<ns>/pembanding.Implisit).Inc at gno.land/p/<ns>/pembanding/pembanding.gno:37
+S05Implisit at gno.land/r/<ns>/maling/maling.gno:43
+
+
+Stack Trace:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:88
+    1  /__w/gno/gno/tm2/pkg/errors/errors.go:103
+    2  /__w/gno/gno/gno.land/pkg/sdk/vm/keeper.go:1560
+    3  /__w/gno/gno/gno.land/pkg/sdk/vm/keeper.go:1514
+    4  /__t/go/1.25.9/x64/src/runtime/panic.go:783
+... 27 more lines elided,events:[]
+--= /Error =--
+

@@ -1,0 +1,19 @@
+# S21GantiKunci maling.S21GantiKunci -> ceroboh
+# net=onyx 2026-12-01T01:53:11Z height=1537817 tx=z+J7kkIWHo4DDG98wGdm97oF3SjbK2pDS9K9RXtTW6g= gas=5403846 1.8s
+# before: brankas[polos=3 implisit=2 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=2@ceroboh implisit=1@maling]
+# after:  brankas[polos=3 implisit=2 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@maling implisit=1@maling]
+
+
+
+
+OK!
+GAS WANTED: 15000000
+GAS USED:   5403846
+HEIGHT:     1537817
+STORAGE DELTA:  115 bytes
+STORAGE FEE:    11500ugnot
+TOTAL TX COST:  26500ugnot
+EVENTS:     [{"bytes_delta":-1,"fee_refund":{"denom":"ugnot","amount":100},"pkg_path":"gno.land/r/<ns>/ceroboh","refund_withheld":false},{"bytes_delta":116,"fee_delta":{"denom":"ugnot","amount":11600},"pkg_path":"gno.land/r/<ns>/maling"}]
+INFO:       
+TX HASH:    z+J7kkIWHo4DDG98wGdm97oF3SjbK2pDS9K9RXtTW6g=
+Enter password.

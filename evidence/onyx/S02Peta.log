@@ -1,0 +1,34 @@
+# S02Peta maling.S02Peta -> brankas
+# net=onyx 2026-12-01T01:51:58Z height=1537797 tx=20RqolM3vQh+ZQJSGa2Jo201brgVWOD0ouxIop3xqSU= gas=3921672 1.8s
+# before: brankas[polos=2 implisit=1 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+# after:  brankas[polos=2 implisit=1 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+
+GAS WANTED: 15000000
+GAS USED:   3921672
+HEIGHT:     1537797
+EVENTS:     []
+INFO:       vm.version=v1.8.0-rc.1
+TX HASH:    20RqolM3vQh+ZQJSGa2Jo201brgVWOD0ouxIop3xqSU=
+Enter password.
+--= Error =--
+Data: gembok: peta.Map.Set: refused, caller gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:msg:0,success:false,log:--= Error =--
+Data: errors.FmtError{format:"gembok: peta.Map.Set: refused, caller gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas", args:[]interface {}(nil)}
+Msg Traces:
+    0  /gnoroot/tm2/pkg/errors/errors.go:103 - VM panic: gembok: peta.Map.Set: refused, caller gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas
+Stacktrace:
+panic: gembok: peta.Map.Set: refused, caller gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas
+gno.land/p/<ns>/gembok.Lock.check at gno.land/p/<ns>/gembok/gembok.gno:88
+gno.land/p/<ns>/gembok.Lock.Check at gno.land/p/<ns>/gembok/gembok.gno:74
+(*gno.land/p/<ns>/gembok/peta.Map).Set at gno.land/p/<ns>/gembok/peta/peta.gno:31
+S02Peta at gno.land/r/<ns>/maling/maling.gno:34
+
+
+Stack Trace:
+    0  /gnoroot/tm2/pkg/errors/errors.go:88
+    1  /gnoroot/tm2/pkg/errors/errors.go:103
+    2  /gnoroot/gno.land/pkg/sdk/vm/keeper.go:1560
+... 29 more lines elided,events:[]
+--= /Error =--
+

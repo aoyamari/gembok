@@ -1,0 +1,34 @@
+# R3 MsgRun: Peta().Set(0, cur, ...)
+# net=local 2026-12-01T01:35:47Z height=47 tx=WrlusDPuZuvvxm8S/MzfEkPVUOxnwTzY2tZ9pRODd64= gas=4917670 0.2s
+# before: brankas[polos=4 implisit=2 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+# after:  brankas[polos=4 implisit=2 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+
+GAS WANTED: 50000000
+GAS USED:   4917670
+HEIGHT:     47
+EVENTS:     []
+INFO:       vm.version=v1.8.0
+TX HASH:    WrlusDPuZuvvxm8S/MzfEkPVUOxnwTzY2tZ9pRODd64=
+Enter password.
+--= Error =--
+Data: gembok: peta.Map.Set: only a code realm can own or mutate, not realm{gno.land/e/<ns>/run:<ns>}
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:msg:0,success:false,log:--= Error =--
+Data: errors.FmtError{format:"gembok: peta.Map.Set: only a code realm can own or mutate, not realm{gno.land/e/<ns>/run:<ns>}", args:[]interface {}(nil)}
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - VM panic: gembok: peta.Map.Set: only a code realm can own or mutate, not realm{gno.land/e/<ns>/run:<ns>}
+Stacktrace:
+panic: gembok: peta.Map.Set: only a code realm can own or mutate, not realm{gno.land/e/<ns>/run:<ns>}
+callerPath at gno.land/p/<ns>/gembok/gembok.gno:111
+gno.land/p/<ns>/gembok.Lock.check at gno.land/p/<ns>/gembok/gembok.gno:81
+gno.land/p/<ns>/gembok.Lock.Check at gno.land/p/<ns>/gembok/gembok.gno:74
+(*gno.land/p/<ns>/gembok/peta.Map).Set at gno.land/p/<ns>/gembok/peta/peta.gno:31
+main at gno.land/e/<ns>/run/tmpkb783mu3.gno:6
+
+
+Stack Trace:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:88
+    1  /__w/gno/gno/tm2/pkg/errors/errors.go:103
+... 32 more lines elided,events:[]
+--= /Error =--
+

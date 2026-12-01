@@ -1,0 +1,16 @@
+# gno test (v1.8.0), r/timbang probes, 2026-12-01 ~01:35 UTC. per-op = (gas at n=11 - gas at n=1) / 10
+# Guard version 1 (used chain.SplitPkgSubPath):
+PolosN   1:358984  11:384058   per-op 2507
+KunciN   1:653434  11:3623008  per-op 296957
+BukuN    1:367188  11:474542   per-op 10735
+PetaN    1:663726  11:3736460  per-op 307273
+# Guard components, per call:
+cur.IsCurrent()            ~5008
+cur.IsUser()+IsEphemeral() ~9024
+cur.PkgPath()              ~5008
+chain.SplitPkgSubPath(p)   ~272346   <- the cost
+# Guard version 2 (direct == / "owner#" prefix compare), the deployed one:
+PolosN   1:1203905 11:1233305  per-op 2940
+KunciN   1:1229009 11:1509449  per-op 28044
+BukuN    1:1207783 11:1319463  per-op 11168
+PetaN    1:1234975 11:1618575  per-op 38360

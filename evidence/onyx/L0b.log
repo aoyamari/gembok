@@ -1,0 +1,19 @@
+# L0b legit brankas.Tambah
+# net=onyx 2026-12-01T01:51:37Z height=1537792 tx=HjaOa31Q8Crdhmtd0UqjZttNvoAq8z/fIcSdxBbPMUY= gas=7614438 1.2s
+# before: brankas[polos=0 implisit=0 kunci=0 buku=0 peta=0 kosong=0] ceroboh[Kunci=0@ceroboh implisit=0@ceroboh]
+# after:  brankas[polos=1 implisit=1 kunci=1 buku=1 peta=1 kosong=0] ceroboh[Kunci=0@ceroboh implisit=0@ceroboh]
+
+
+
+
+OK!
+GAS WANTED: 15000000
+GAS USED:   7614438
+HEIGHT:     1537792
+STORAGE DELTA:  2186 bytes
+STORAGE FEE:    218600ugnot
+TOTAL TX COST:  233600ugnot
+EVENTS:     [{"bytes_delta":2186,"fee_delta":{"denom":"ugnot","amount":218600},"pkg_path":"gno.land/r/<ns>/brankas"}]
+INFO:       
+TX HASH:    HjaOa31Q8Crdhmtd0UqjZttNvoAq8z/fIcSdxBbPMUY=
+Enter password.

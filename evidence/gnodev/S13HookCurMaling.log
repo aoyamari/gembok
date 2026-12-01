@@ -1,0 +1,34 @@
+# S13HookCurMaling maling.S13HookCurMaling -> brankas
+# net=local 2026-12-01T01:35:42Z height=35 tx=cr5DnUmHVwIXtBd5EIV2tL58Mxd/OJ1U/J1zmC/vQ+o= gas=3819568 0.1s
+# before: brankas[polos=3 implisit=2 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+# after:  brankas[polos=3 implisit=2 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+
+GAS WANTED: 50000000
+GAS USED:   3819568
+HEIGHT:     35
+EVENTS:     []
+INFO:       vm.version=v1.8.0
+TX HASH:    cr5DnUmHVwIXtBd5EIV2tL58Mxd/OJ1U/J1zmC/vQ+o=
+Enter password.
+--= Error =--
+Data: gembok: Counter.Inc: realm value is not the live caller's cur
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:msg:0,success:false,log:--= Error =--
+Data: errors.FmtError{format:"gembok: Counter.Inc: realm value is not the live caller's cur", args:[]interface {}(nil)}
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - VM panic: gembok: Counter.Inc: realm value is not the live caller's cur
+Stacktrace:
+panic: gembok: Counter.Inc: realm value is not the live caller's cur
+callerPath at gno.land/p/<ns>/gembok/gembok.gno:108
+gno.land/p/<ns>/gembok.Lock.check at gno.land/p/<ns>/gembok/gembok.gno:81
+(*gno.land/p/<ns>/gembok.Counter).Inc at gno.land/p/<ns>/gembok/counter.gno:18
+(anonymous) at gno.land/r/<ns>/maling/maling.gno:103
+Kunjungi at gno.land/r/<ns>/brankas/brankas.gno:76
+S13HookCurMaling at gno.land/r/<ns>/maling/maling.gno:103
+
+
+Stack Trace:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:88
+... 31 more lines elided,events:[]
+--= /Error =--
+

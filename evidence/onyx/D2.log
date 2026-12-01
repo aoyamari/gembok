@@ -1,0 +1,15 @@
+# D2 addpkg ujitulis: assign ceroboh.Kunci from another realm
+# net=onyx 2026-12-01T01:53:24Z height=1537821 tx=ZGwEbgJw2sWf2OOp6TceC/h6yzSNwYIURXBlUYLZtLw= gas=2995744 1.9s
+# before: brankas[polos=4 implisit=3 kunci=2 buku=3 peta=2 kosong=0] ceroboh[Kunci=1@maling implisit=1@maling]
+# after:  brankas[polos=4 implisit=3 kunci=2 buku=3 peta=2 kosong=0] ceroboh[Kunci=1@maling implisit=1@maling]
+
+
+OK!
+GAS WANTED: 15000000
+GAS USED:   2995744
+HEIGHT:     1537821
+EVENTS:     []
+INFO:       
+TX HASH:    ZGwEbgJw2sWf2OOp6TceC/h6yzSNwYIURXBlUYLZtLw=
+PKGPATH:    gno.land/r/<ns>/ujitulis
+Enter password.

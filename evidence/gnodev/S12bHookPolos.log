@@ -1,0 +1,19 @@
+# S12bHookPolos maling.S12bHookPolos -> brankas
+# net=local 2026-12-01T01:35:40Z height=31 tx=ay5uYKRdredciQkviZjAPFNx6M2Dbo0p2DmsP8wCB0o= gas=5775477 0.2s
+# before: brankas[polos=2 implisit=2 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+# after:  brankas[polos=3 implisit=2 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+
+
+
+
+OK!
+GAS WANTED: 50000000
+GAS USED:   5775477
+HEIGHT:     31
+STORAGE DELTA:  116 bytes
+STORAGE FEE:    11600ugnot
+TOTAL TX COST:  1011600ugnot
+EVENTS:     [{"bytes_delta":116,"fee_delta":{"denom":"ugnot","amount":11600},"pkg_path":"gno.land/r/<ns>/maling"}]
+INFO:       
+TX HASH:    ay5uYKRdredciQkviZjAPFNx6M2Dbo0p2DmsP8wCB0o=
+Enter password.

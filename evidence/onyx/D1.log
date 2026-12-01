@@ -1,0 +1,15 @@
+# D1 addpkg ujipun: pun *gembok.Counter -> attacker type
+# net=onyx 2026-12-01T01:53:21Z height=1537820 tx=gZ/o/3ObydzfImzKLlIiQoW3Rx+xW/SCqpi9CGP2dgw= gas=2957272 1.8s
+# before: brankas[polos=4 implisit=3 kunci=2 buku=3 peta=2 kosong=0] ceroboh[Kunci=1@maling implisit=1@maling]
+# after:  brankas[polos=4 implisit=3 kunci=2 buku=3 peta=2 kosong=0] ceroboh[Kunci=1@maling implisit=1@maling]
+
+
+OK!
+GAS WANTED: 15000000
+GAS USED:   2957272
+HEIGHT:     1537820
+EVENTS:     []
+INFO:       
+TX HASH:    gZ/o/3ObydzfImzKLlIiQoW3Rx+xW/SCqpi9CGP2dgw=
+PKGPATH:    gno.land/r/<ns>/ujipun
+Enter password.

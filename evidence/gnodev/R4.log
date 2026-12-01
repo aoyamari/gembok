@@ -1,0 +1,17 @@
+# R4 MsgRun: Buku().Set(...)
+# net=local 2026-12-01T01:35:48Z height=49 tx=EMa3931xa3Dy046R5cy5uDR2idCkCAcykXCF8Ru3kO4= gas=7072345 0.2s
+# before: brankas[polos=4 implisit=2 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+# after:  brankas[polos=4 implisit=2 kunci=1 buku=3 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+
+
+OK!
+GAS WANTED: 50000000
+GAS USED:   7072345
+HEIGHT:     49
+STORAGE DELTA:  1990 bytes
+STORAGE FEE:    199000ugnot
+TOTAL TX COST:  1199000ugnot
+EVENTS:     [{"bytes_delta":1990,"fee_delta":{"denom":"ugnot","amount":199000},"pkg_path":"gno.land/r/<ns>/brankas"}]
+INFO:       
+TX HASH:    EMa3931xa3Dy046R5cy5uDR2idCkCAcykXCF8Ru3kO4=
+Enter password.

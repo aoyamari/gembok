@@ -1,0 +1,34 @@
+# S10Embed maling.S10Embed -> brankas
+# net=onyx 2026-12-01T01:52:18Z height=1537803 tx=DJIK41R3v8s1e5/MR4eyjAgb4/CxiT/FfuGeb9C4ecY= gas=3767776 1.6s
+# before: brankas[polos=2 implisit=1 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+# after:  brankas[polos=2 implisit=1 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+
+GAS WANTED: 15000000
+GAS USED:   3767776
+HEIGHT:     1537803
+EVENTS:     []
+INFO:       vm.version=v1.8.0-rc.1
+TX HASH:    DJIK41R3v8s1e5/MR4eyjAgb4/CxiT/FfuGeb9C4ecY=
+Enter password.
+--= Error =--
+Data: gembok: Counter.Inc: refused, caller gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas
+Msg Traces:
+    0  /__w/gno/gno/tm2/pkg/errors/errors.go:103 - deliver transaction failed: log:msg:0,success:false,log:--= Error =--
+Data: errors.FmtError{format:"gembok: Counter.Inc: refused, caller gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas", args:[]interface {}(nil)}
+Msg Traces:
+    0  /gnoroot/tm2/pkg/errors/errors.go:103 - VM panic: gembok: Counter.Inc: refused, caller gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas
+Stacktrace:
+panic: gembok: Counter.Inc: refused, caller gno.land/r/<ns>/maling is not owner gno.land/r/<ns>/brankas
+gno.land/p/<ns>/gembok.Lock.check at gno.land/p/<ns>/gembok/gembok.gno:88
+(*gno.land/p/<ns>/gembok.Counter).Inc at gno.land/p/<ns>/gembok/counter.gno:18
+S10Embed at gno.land/r/<ns>/maling/maling.gno:60
+
+
+Stack Trace:
+    0  /gnoroot/tm2/pkg/errors/errors.go:88
+    1  /gnoroot/tm2/pkg/errors/errors.go:103
+    2  /gnoroot/gno.land/pkg/sdk/vm/keeper.go:1560
+    3  /gnoroot/gno.land/pkg/sdk/vm/keeper.go:1514
+... 28 more lines elided,events:[]
+--= /Error =--
+

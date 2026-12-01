@@ -1,0 +1,6 @@
+p/<A>/gembok storage: 5576, deposit: 557600
+p/<A>/gembok/peta storage: 2651, deposit: 265100
+p/<A>/pembanding storage: 2479, deposit: 247900
+r/<A>/brankas storage: 31710, deposit: 3171000
+r/<A>/ceroboh storage: 11849, deposit: 1184900
+r/<A>/maling storage: 22185, deposit: 2218500

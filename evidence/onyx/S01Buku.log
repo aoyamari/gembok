@@ -1,0 +1,19 @@
+# S01Buku maling.S01Buku -> brankas
+# net=onyx 2026-12-01T01:51:52Z height=1537795 tx=wdGiom1g0YxQmycDXv3rk6fwaVk/4kZThYGw0V+H78M= gas=6537364 1.9s
+# before: brankas[polos=2 implisit=1 kunci=1 buku=1 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+# after:  brankas[polos=2 implisit=1 kunci=1 buku=2 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+
+
+
+
+OK!
+GAS WANTED: 15000000
+GAS USED:   6537364
+HEIGHT:     1537795
+STORAGE DELTA:  2107 bytes
+STORAGE FEE:    210700ugnot
+TOTAL TX COST:  225700ugnot
+EVENTS:     [{"bytes_delta":1996,"fee_delta":{"denom":"ugnot","amount":199600},"pkg_path":"gno.land/r/<ns>/brankas"},{"bytes_delta":111,"fee_delta":{"denom":"ugnot","amount":11100},"pkg_path":"gno.land/r/<ns>/maling"}]
+INFO:       
+TX HASH:    wdGiom1g0YxQmycDXv3rk6fwaVk/4kZThYGw0V+H78M=
+Enter password.

@@ -1,0 +1,19 @@
+# L0c legit ceroboh.Tambah
+# net=onyx 2026-12-01T01:51:45Z height=1537793 tx=DltRANI21nqFeLczHs1tuc9e5BJCzOV2EveftvCmE4Q= gas=3519621 6.0s
+# before: brankas[polos=1 implisit=1 kunci=1 buku=1 peta=1 kosong=0] ceroboh[Kunci=0@ceroboh implisit=0@ceroboh]
+# after:  brankas[polos=1 implisit=1 kunci=1 buku=1 peta=1 kosong=0] ceroboh[Kunci=1@ceroboh implisit=1@ceroboh]
+
+
+
+
+OK!
+GAS WANTED: 15000000
+GAS USED:   3519621
+HEIGHT:     1537793
+STORAGE DELTA:  25 bytes
+STORAGE FEE:    2500ugnot
+TOTAL TX COST:  17500ugnot
+EVENTS:     [{"bytes_delta":25,"fee_delta":{"denom":"ugnot","amount":2500},"pkg_path":"gno.land/r/<ns>/ceroboh"}]
+INFO:       
+TX HASH:    DltRANI21nqFeLczHs1tuc9e5BJCzOV2EveftvCmE4Q=
+Enter password.
