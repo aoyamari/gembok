@@ -1,0 +1,11 @@
+# Onyx front page link check, 2026-12-01T03:07:45Z
+200 https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok
+links in Render(): 7; gnodev namespace in Render(): False
+200 https://github.com/aoyamari/gembok
+200 https://onyx.testnets.gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok
+200 https://onyx.testnets.gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok/peta
+200 https://onyx.testnets.gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/pembanding
+200 https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/brankas
+200 https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/ceroboh
+200 https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/maling
+deployed gembok.gno == repo: True

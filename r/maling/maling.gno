@@ -17,6 +17,15 @@ import (
 
 var jurnal = map[string]int64{} // attack id -> block height of the last success
 
+// home is "/r/<ns>/", taken from this realm's own path so Render's links are
+// right on any chain (they used to hard-code the gnodev namespace).
+var home string
+
+func init(cur realm) {
+	p := cur.PkgPath()
+	home = "/" + strings.TrimPrefix(p[:strings.LastIndex(p, "/")+1], "gno.land/")
+}
+
 func berhasil(id string) { jurnal[id] = runtime.ChainHeight() }
 
 // ---- against brankas (leaked pointers, visitor hook) ----
@@ -193,7 +202,7 @@ func Render(_ string) string {
 		if h, ok := jurnal[a.id]; ok {
 			got = ufmt.Sprintf("succeeded at block %d", h)
 		}
-		b.WriteString(ufmt.Sprintf("| `%s` | [%s](%s) | %s | %s | %s |\n", a.id, a.target, "/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/"+a.target, a.try, a.expect, got))
+		b.WriteString(ufmt.Sprintf("| `%s` | [%s](%s) | %s | %s | %s |\n", a.id, a.target, home+a.target, a.try, a.expect, got))
 	}
 	return b.String()
 }

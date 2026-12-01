@@ -14,6 +14,7 @@ network the log comes from.
 | `onyx-storage.txt` | `vm/qstorage` for the six deployed packages: bytes stored and storage deposit, after the matrix ran. |
 | `gas.tsv` | Gas per mutation and per transaction from `r/timbang`, under `gno test` and on gnodev. |
 | `gas-guard-v1-vs-v2.txt` | Why the guard no longer calls `chain.SplitPkgSubPath`: per-call probes and before/after numbers (`gno test`). |
+| `onyx-frontpage-links.txt` | HTTP status of the front page `r/<A>/gembok` on Onyx and of every link in its `Render()`, checked right after it went live. |
 | `render/` | What gnoweb showed: the three demo realms on gnodev before and after the matrix, and `brankas`/`ceroboh` on Onyx after it. |
 
 In `results.tsv`, `tx` is `OK` when the transaction succeeded and `FAILED` when it was refused (an

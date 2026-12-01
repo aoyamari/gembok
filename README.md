@@ -5,6 +5,8 @@
 It comes with a live attack matrix (two victim realms and a thief realm) deployed on the Onyx testnet,
 so you can see which objects fail closed and which do not.
 
+**Live demo:** https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok (front page on the Onyx testnet, with links to all six packages)
+
 > **What this is not.** It is not a VM bug report. The behaviour it guards against is documented
 > (borrow rule #2 in `docs/resources/gno-interrealm.md`, and `gno-security-guide.md` §5.1a), and the
 > official advice is simply *do not hand out pointers to mutable state* and *do not run caller-supplied
@@ -122,8 +124,12 @@ These are the documented rules (security guide §8 checklist); Gembok does not c
 
 ## Live demo on Onyx (`onyx-1`)
 
+Start at the front page: **https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok**. It is a separate realm (`r/gembok`) with one paragraph and a link to each
+package; it builds the links from its own path, so they point to the right namespace on any chain.
+
 | Package | Role | Link |
 |---|---|---|
+| `r/…/gembok` | front page: what Gembok is, and links to the six packages below | https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok |
 | `p/…/gembok` | the library (Lock, Counter) | https://onyx.testnets.gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok |
 | `p/…/gembok/peta` | owner-bound map | https://onyx.testnets.gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok/peta |
 | `p/…/pembanding` | the two weak counters for comparison: `Polos` (no guard) and `Implisit` (design A, checks `unsafe.CurrentRealm()`) | https://onyx.testnets.gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/pembanding |
@@ -141,9 +147,13 @@ Deployment record (deployer `g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e`; each pac
 | `gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/brankas` | `frFRHtU7rIsHqSKh9Bj6+3NNQKEGPBeNIu6IknYtYjA=` | 1537757 | 8,933,740 | 01:49:38 | 28.1 s | 31,710 B / 3.1710 GNOT |
 | `gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/ceroboh` | `SUv0EMXqzr594guRfchk9rIrWqqCzZOwYWB47Q1lvRU=` | 1537768 | 6,373,355 | 01:50:17 | 34.8 s | 11,849 B / 1.1849 GNOT |
 | `gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/maling` | `Z9bJ0cdPZ2zr7eBXWLiQG7WBTKdsKlI8yyPKQoAOy2g=` | 1537780 | 12,401,991 | 01:50:56 | 27.7 s | 22,185 B / 2.2185 GNOT |
+| `gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok` (front page) | `BGp9969pQEBVbUcKD7zpf3DDV1HvQDbB0B+2t7IsMI8=` | 1539072 | 7,440,190 | 03:06:53 | 41.8 s | 8,894 B / 0.8894 GNOT |
 
 All on 2026-12-01. "Live after" is the time from submitting `addpkg` until `vm/qfile` and gnoweb answered.
 Storage is from `vm/qstorage` after the matrix ran, so the realms include the state the attacks added.
+The front page was added after the matrix, at 03:06 UTC; no other package was redeployed, so their state
+is the one the matrix left. The front page and all seven links in it (six packages and this repo)
+returned 200 right after it went live ([`evidence/onyx-frontpage-links.txt`](evidence/onyx-frontpage-links.txt)).
 The two deliberately broken packages from rows D1 and D2 (`gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/ujipun`, `…/ujitulis`) are
 on chain as `does not compile` and were never enabled.
 
@@ -161,9 +171,12 @@ realms are public, so anyone can move these numbers):
 ```
 
 Known issue: on Onyx, the target links inside `maling`'s page point to the gnodev namespace
-(`/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/brankas`) and return 404. The deploy-time namespace rewrite
-only matched `gno.land/p|r/…` import paths, not this bare `/r/…` string. The code is otherwise identical to
-this repo; use the links in the table above.
+(`/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/brankas`) and return 404. The deployed `maling` hard-coded that
+string in `Render()`, and the deploy-time namespace rewrite only matched `gno.land/p|r/…` import paths.
+Use the front page (https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok) or the table above instead: their links work. This repo's `maling` now takes its
+namespace from its own path (a small `init` and the link line in `Render()`), which is right on gnodev and
+on any new deploy. The Onyx copy was not redeployed, to keep its state, so it differs from this repo in
+exactly those lines.
 
 Try one attack yourself (testnet key needed):
 
@@ -313,7 +326,7 @@ gno lint ./...
 gno test ./...
 ```
 
-Expected: `ok` for `./p/gembok`, `./p/gembok/peta` and `./r/timbang`.
+Expected: `ok` for `./p/gembok`, `./p/gembok/peta`, `./r/gembok` and `./r/timbang`.
 
 - `p/gembok`: 9 unit tests (owner can mutate; nil, user, forged, stale and zero-value realms refused;
   `#sub` identities accepted; no pun through `any`; `Lock` as a building block) and 5 filetests in
@@ -324,6 +337,7 @@ Expected: `ok` for `./p/gembok`, `./p/gembok/peta` and `./r/timbang`.
   - `z4`: the S21 limit, documented;
   - `z5`: writing another realm's variable is refused.
 - `p/gembok/peta`: 2 tests (map operations; forged, nil and zero-value refused).
+- `r/gembok`: 2 tests (the namespace is read from the realm's own path; the front page links to all six packages).
 - `r/timbang`: 12 gas probes. Run `gno test -v ./r/timbang` to see `--- GAS:` per test.
 
 Dependencies such as `p/nt/avl/v0` are downloaded by `gno` from `rpc.gno.land` on first use. Note that
@@ -347,7 +361,8 @@ gnokey maketx call -pkgpath gno.land/r/$NS/maling  -func S01Polos $TX demo  # wo
 gnokey maketx call -pkgpath gno.land/r/$NS/maling  -func S02Kunci $TX demo  # refused by Gembok
 ```
 
-Then open http://127.0.0.1:8888/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/brankas and `/maling`.
+Then open http://127.0.0.1:8888/r/g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5/gembok (front page),
+`/brankas` and `/maling`.
 Every attack is a function on `maling` with the row's name (`S01Polos` … `S21GantiKunci`).
 
 The source uses gnodev's test namespace (`g1jg8mtutu9khhfwc4nxmuhcpftf0pajdhfvsqf5`, the `devtest` key).
@@ -364,5 +379,6 @@ each package were deployed: `filetests/` and sub-packages stay in the repo. `r/t
 | `r/brankas` | *brankas* = safe / vault. Objects: `kunci` (*lock*), `buku` (*book*), `peta`. `Tambah` = deposit, `Kunjungi` = visit |
 | `r/ceroboh` | *ceroboh* = careless. `Ganti*` = replace, `Bocor` = leak |
 | `r/maling` | *maling* = thief |
+| `r/gembok` | the front page of the live demo (links only) |
 | `r/timbang` | *timbang* = scales (gas bench, not deployed) |
 | `evidence/` | raw results: matrix logs per transaction, gas tables, gpas verdicts, rendered pages |
