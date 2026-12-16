@@ -2,6 +2,25 @@
 
 *Gembok* is Indonesian for padlock. A small Gno library of `/p/` objects (`Lock`, `Counter`, `peta.Map`) that only the realm that created them can change, written in pure Gno for [Gno.land](https://gno.land).
 
+## Live on Gno.land mainnet (gnoland-1)
+
+- Front page (hub): https://gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok
+- Library: [`gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok`](https://gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok)
+
+All seven packages on mainnet (status from gno.land on 2026-12-16):
+
+- `r/gembok`, front page: https://gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok
+- `p/gembok`, the library (Lock, Counter): https://gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok
+- `p/gembok/peta`, owner-bound map: https://gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok/peta
+- `p/pembanding`, comparison counters: https://gno.land/p/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/pembanding
+- `r/brankas`, victim 1, the vault: https://gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/brankas
+- `r/ceroboh`, victim 2, the careless vault: https://gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/ceroboh
+- `r/maling`, the thief: pending GPAS review
+
+Deployed with the same key as the Onyx testnet build (`g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e`).
+
+---
+
 On Gno, a leaked pointer to a `/p/` object lets another realm write it. That is borrow rule #2, and it is documented. Gembok mutators take the caller's live `cur`, like `Inc(0, cur)`, and accept only the owner realm, so a leaked handle fails closed. Open the live attack matrix on [gnoweb](https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok): no wallet and no JavaScript required to read it.
 
 - Demo video: https://youtu.be/HGwMd-KyH5o
@@ -130,7 +149,7 @@ top of every mutator (`Counter` and `peta.Map` are written exactly that way).
 
 These are the documented rules (security guide §8 checklist); Gembok does not change the VM.
 
-## Live demo on Onyx (`onyx-1`)
+## Onyx testnet demo (`onyx-1`): where the attack journal lives
 
 Start at the front page: **https://onyx.testnets.gno.land/r/g1wqe0anscddfqgeqxdcgru6an0awzer8stq3c7e/gembok**. It is a separate realm (`r/gembok`) with one paragraph and a link to each
 package; it builds the links from its own path, so they point to the right namespace on any chain.
